@@ -3,7 +3,7 @@
 #### 1. 서비스
 - [기술 상세](https://github.com/boostcamp-2020/IssueTracker-33/wiki/%EA%B8%B0%EC%88%A0-%EC%83%81%EC%84%B8)
 
-#### 2. 컨벤션
+#### 2. [컨벤션](https://github.com/boostcamp-2020/IssueTracker-33/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 #### 3. 회의록
 - [20201026 월](https://github.com/boostcamp-2020/IssueTracker-33/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-20201026(%EC%9B%94))
