@@ -7,6 +7,7 @@
 - [Ground Rule](https://github.com/boostcamp-2020/IssueTracker-33/wiki/Ground-Rule)
 - [컨벤션](https://github.com/boostcamp-2020/IssueTracker-33/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [개발 방식](https://github.com/boostcamp-2020/IssueTracker-33/wiki/%EA%B0%9C%EB%B0%9C-%EB%B0%A9%EC%8B%9D)
+- [프로젝트 구조](https://github.com/boostcamp-2020/IssueTracker-33/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0)
 
 #### 3. 회의록
 - [20201026 월](https://github.com/boostcamp-2020/IssueTracker-33/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-20201026(%EC%9B%94))
