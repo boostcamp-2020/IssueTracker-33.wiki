@@ -21,3 +21,4 @@
 - [Week1](https://github.com/boostcamp-2020/IssueTracker-33/wiki/Week1-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 #### 5. 개발일지
+- [20201029 목](https://github.com/boostcamp-2020/IssueTracker-33/wiki/20201029(%EB%AA%A9))
