@@ -16,6 +16,7 @@
 - [20201026 월](https://github.com/boostcamp-2020/IssueTracker-33/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-20201026(%EC%9B%94))
 - [20201027 화](https://github.com/boostcamp-2020/IssueTracker-33/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-20201027(%ED%99%94))
 - [20201028 수](https://github.com/boostcamp-2020/IssueTracker-33/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-20201028(%EC%88%98))
+- [20201029 목](https://github.com/boostcamp-2020/IssueTracker-33/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-20201029(%EB%AA%A9))
 
 #### 4. 스크럼
 - [Week1](https://github.com/boostcamp-2020/IssueTracker-33/wiki/Week1-%EC%8A%A4%ED%81%AC%EB%9F%BC)
