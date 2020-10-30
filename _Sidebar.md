@@ -23,3 +23,5 @@
 
 #### 5. 개발일지
 - [20201029 목](https://github.com/boostcamp-2020/IssueTracker-33/wiki/20201029(%EB%AA%A9))
+
+#### 6. 회고
