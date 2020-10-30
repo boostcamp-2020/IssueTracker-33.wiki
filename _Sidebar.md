@@ -25,3 +25,4 @@
 - [20201029 목](https://github.com/boostcamp-2020/IssueTracker-33/wiki/20201029(%EB%AA%A9))
 
 #### 6. 회고
+- [20201030 피어세션](https://github.com/boostcamp-2020/IssueTracker-33/wiki/20201030(%EA%B8%88)-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
