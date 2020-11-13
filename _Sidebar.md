@@ -4,7 +4,6 @@
 - [요구사항 기술서](https://github.com/boostcamp-2020/IssueTracker-33/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
 - [기술 상세](https://github.com/boostcamp-2020/IssueTracker-33/wiki/%EA%B8%B0%EC%88%A0-%EC%83%81%EC%84%B8)
 - [프로젝트 구조](https://github.com/boostcamp-2020/IssueTracker-33/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0)
-- [서버 인스턴스 담당](https://github.com/boostcamp-2020/IssueTracker-33/wiki/%EC%84%9C%EB%B2%84-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EB%8B%B4%EB%8B%B9)
 
 #### 2. 규칙
 - [Ground Rule](https://github.com/boostcamp-2020/IssueTracker-33/wiki/Ground-Rule)
