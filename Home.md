@@ -23,4 +23,4 @@ URL: [IssueTracker](http://49.50.172.98)
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript&style=flat) ![react](https://img.shields.io/badge/react-17.0.1-blue?logo=react&style=flat) ![webpack](https://img.shields.io/badge/webpack-5.3.0-skyblue?logo=webpack&style=flat)![Babel](https://img.shields.io/badge/Babel-7.2.0-yellow?logo=babel&style=flat)
 
-![Node.JS](https://img.shields.io/badge/node.JS-12.18.2-green?logo=node.js&style=flat)![Express](https://img.shields.io/badge/express.JS-4.17.1-green?logo=express.js&style=flat)![mysql](https://img.shields.io/badge/MySQL-2.2.5-orange?logo=mysql&style=flat)
+![Node.JS](https://img.shields.io/badge/node.JS-12.18.2-green?logo=node.js&style=flat)![Express](https://img.shields.io/badge/express.JS-4.17.1-green?logo=express.js&style=flat)![mysql](https://img.shields.io/badge/MySQL-5.7.32-orange?logo=mysql&style=flat)
