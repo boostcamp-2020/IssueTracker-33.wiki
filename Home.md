@@ -1,6 +1,7 @@
 ## 👋 소개
 
 부스트캠프2020 5기 그룹33의 Issue Tracker 클론 프로젝트입니다 :)
+URL: [IssueTracker](http://49.50.172.98)
 
 ![image](https://user-images.githubusercontent.com/38778829/98254991-3e0aa900-1fc0-11eb-8b0a-bf66ef7c29af.png)
 
