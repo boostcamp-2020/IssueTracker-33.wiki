@@ -8,7 +8,6 @@
 #### 2. 규칙
 - [Ground Rule](https://github.com/boostcamp-2020/IssueTracker-33/wiki/Ground-Rule)
 - [컨벤션](https://github.com/boostcamp-2020/IssueTracker-33/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [개발 방식](https://github.com/boostcamp-2020/IssueTracker-33/wiki/%EA%B0%9C%EB%B0%9C-%EB%B0%A9%EC%8B%9D)
 
 
 #### 3. 회의록
