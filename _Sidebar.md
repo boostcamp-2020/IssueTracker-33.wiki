@@ -31,3 +31,4 @@
 - [20201030 팀 회고](https://github.com/boostcamp-2020/IssueTracker-33/wiki/20201030(%EA%B8%88)-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
 - [20201106 팀 회고](https://github.com/boostcamp-2020/IssueTracker-33/wiki/20201106(%EA%B8%88)-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0)
 - [20201113 피어세션](https://github.com/boostcamp-2020/IssueTracker-33/wiki/20201113(%EA%B8%88)_%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
+- [20201113 그룹회고](https://github.com/boostcamp-2020/IssueTracker-33/wiki/20201113(%EA%B8%88)_%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0)
