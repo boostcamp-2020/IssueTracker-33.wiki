@@ -26,10 +26,7 @@
 - [Week2](https://github.com/boostcamp-2020/IssueTracker-33/wiki/Week2-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [Week3](https://github.com/boostcamp-2020/IssueTracker-33/wiki/Week3-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
-#### 5. 개발일지
-- [20201029 목](https://github.com/boostcamp-2020/IssueTracker-33/wiki/20201029(%EB%AA%A9))
-
-#### 6. 회고
+#### 5. 회고
 - [20201030 피어세션](https://github.com/boostcamp-2020/IssueTracker-33/wiki/20201030(%EA%B8%88)-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
 - [20201106 피어세션](https://github.com/boostcamp-2020/IssueTracker-33/wiki/20201106(%EA%B8%88)-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
 - [20201030 팀 회고](https://github.com/boostcamp-2020/IssueTracker-33/wiki/20201030(%EA%B8%88)-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
